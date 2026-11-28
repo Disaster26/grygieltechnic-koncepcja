@@ -147,6 +147,7 @@ form .btn{margin-top:18px}
 /* stopka */
 footer{background:var(--gr);color:#B9BDC2;padding:56px 0 30px;font-size:15px}
 .st{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.st>div{min-width:0}
 footer .logo{margin-bottom:14px}
 footer h3{color:#fff;font-size:17px;margin-bottom:12px}
 footer a{text-decoration:none}
@@ -169,7 +170,7 @@ footer li,.dane strong{overflow-wrap:anywhere}
 @media (max-width:1100px){
 .nav{gap:22px}.tel span{display:none}
 .uslugi{grid-template-columns:repeat(2,1fr)}
-.st{grid-template-columns:1fr 1fr}
+.st{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}
 }
 /* telefon */
 @media (max-width:860px){
@@ -383,7 +384,7 @@ footer li,.dane strong{overflow-wrap:anywhere}
    </div>
    <div><h3>Usługi</h3><ul><li><a href="#uslugi">Naprawy i serwis</a></li><li><a href="#uslugi">Montaż i instalacje</a></li><li><a href="#uslugi">Pomiary i dokumentacja</a></li><li><a href="#przeplywomierze">Przepływomierze</a></li></ul></div>
    <div><h3>Kontakt</h3><ul><li><a href="tel:+48696498805">696 498 805</a></li><li><a href="mailto:grygiel.janusz@gmail.com">grygiel.janusz@gmail.com</a></li></ul></div>
-   <div><h3>Adres</h3><ul><li>ul. Dębowa 4/36</li><li>93-102 Łódź</li><li style="white-space:nowrap">NIP 726 229 38 40</li></ul></div>
+   <div><h3>Adres</h3><ul><li>ul. Dębowa 4/36</li><li>93-102 Łódź</li><li>NIP 726&nbsp;229&nbsp;38&nbsp;40</li></ul></div>
   </div>
   <div class="st-dol">
    <p>© 2026 Grygiel TECHNIC. Zdjęcia poglądowe: Pexels; przepływomierz i przetwornik: Bitjungle, CC BY-SA 4.0, Wikimedia Commons.</p>
