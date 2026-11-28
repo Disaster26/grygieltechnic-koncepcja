@@ -109,8 +109,8 @@ section{position:relative}
 .dk-trace{position:absolute;right:0;top:0;width:min(46vw,640px);height:100%;opacity:.16;pointer-events:none}
 /* realizacja */
 .sz{background:var(--sz)}
-.real{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(36px,5vw,80px);align-items:center}
-.real figure{margin:0;width:min(100%,340px);background:#fff;padding:10px;border:1px solid var(--line)}
+.real{display:grid;grid-template-columns:340px minmax(0,1fr);gap:clamp(36px,5vw,80px);align-items:center}
+.real figure{margin:0;width:100%;max-width:340px;background:#fff;padding:10px;border:1px solid var(--line)}
 .real figure img{width:100%}
 .real figcaption{font-size:13.5px;color:var(--mut);padding:10px 4px 2px}
 .real p{max-width:40em}
@@ -185,7 +185,7 @@ footer li,.dane strong{overflow-wrap:anywhere}
 .menu-open .nav .tel-m{display:flex}
 .logo svg{width:40px;height:40px}.logo b{font-size:18px}
 .prod,.real,.kontakt{grid-template-columns:1fr}
-.real figure{width:min(100%,320px)}
+.real{grid-template-columns:1fr}.real figure{max-width:320px}
 }
 .nav .tel-m{display:none;margin-top:22px;color:var(--or)!important;border:0!important}
 @media (max-width:760px){
@@ -224,7 +224,7 @@ footer li,.dane strong{overflow-wrap:anywhere}
 <a class="skip" href="#tresc">Przejdź do treści</a>
 <header class="top" id="top">
  <div class="wrap">
-  <a class="logo" href="./" aria-label="Grygiel TECHNIC - strona główna">
+  <a class="logo" href="./">
    <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M10 26 49 4v23h41v38L50 88 10 65Z" fill="#EC7F00"/><g fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"><path d="M42 17v17h21M18 32v28l21 13M29 36v20l21 13 24-14V42H34v-9M36 50l14 9 14-9M81 35v23L60 73"/><circle cx="42" cy="14" r="3"/><circle cx="66" cy="34" r="3"/><circle cx="18" cy="29" r="3"/><circle cx="41.5" cy="75.5" r="3"/><circle cx="29" cy="33" r="3"/><circle cx="34" cy="30" r="3"/><circle cx="33.5" cy="48.5" r="3"/><circle cx="66.5" cy="48.5" r="3"/><circle cx="81" cy="32" r="3"/><circle cx="57.5" cy="75" r="3"/></g></svg>
    <b>Grygiel<span>TECHNIC</span></b>
   </a>
@@ -379,7 +379,7 @@ footer li,.dane strong{overflow-wrap:anywhere}
  <div class="wrap">
   <div class="st">
    <div>
-    <a class="logo" href="./" aria-label="Grygiel TECHNIC"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M10 26 49 4v23h41v38L50 88 10 65Z" fill="#EC7F00"/><g fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"><path d="M42 17v17h21M18 32v28l21 13M29 36v20l21 13 24-14V42H34v-9M36 50l14 9 14-9M81 35v23L60 73"/><circle cx="42" cy="14" r="3"/><circle cx="66" cy="34" r="3"/><circle cx="18" cy="29" r="3"/><circle cx="41.5" cy="75.5" r="3"/><circle cx="29" cy="33" r="3"/><circle cx="34" cy="30" r="3"/><circle cx="33.5" cy="48.5" r="3"/><circle cx="66.5" cy="48.5" r="3"/><circle cx="81" cy="32" r="3"/><circle cx="57.5" cy="75" r="3"/></g></svg><b>Grygiel<span>TECHNIC</span></b></a>
+    <a class="logo" href="./"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M10 26 49 4v23h41v38L50 88 10 65Z" fill="#EC7F00"/><g fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"><path d="M42 17v17h21M18 32v28l21 13M29 36v20l21 13 24-14V42H34v-9M36 50l14 9 14-9M81 35v23L60 73"/><circle cx="42" cy="14" r="3"/><circle cx="66" cy="34" r="3"/><circle cx="18" cy="29" r="3"/><circle cx="41.5" cy="75.5" r="3"/><circle cx="29" cy="33" r="3"/><circle cx="34" cy="30" r="3"/><circle cx="33.5" cy="48.5" r="3"/><circle cx="66.5" cy="48.5" r="3"/><circle cx="81" cy="32" r="3"/><circle cx="57.5" cy="75" r="3"/></g></svg><b>Grygiel<span>TECHNIC</span></b></a>
     <p style="margin:0">Usługi techniczne i produkcja przepływomierzy, Łódź.</p>
    </div>
    <div><h3>Usługi</h3><ul><li><a href="#uslugi">Naprawy i serwis</a></li><li><a href="#uslugi">Montaż i instalacje</a></li><li><a href="#uslugi">Pomiary i dokumentacja</a></li><li><a href="#przeplywomierze">Przepływomierze</a></li></ul></div>
